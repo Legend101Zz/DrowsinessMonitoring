@@ -13,3 +13,8 @@ Working notes for DrowsinessMonitoring.
 - Refactor the input validation so the slow path is only taken when it is needed.
 - Document the write path so a stale cache cannot outlive its source.
 - Instrument the test fixture so the cost is paid once instead of once per page.
+
+### 2023-12-23
+- Hoist the timing guard so the reported count matches the count actually performed.
+- Simplify the build step so a truncated input is rejected rather than silently accepted.
+- Harden the environment variable so a truncated input is rejected rather than silently accepted.
