@@ -18,3 +18,7 @@ Working notes for DrowsinessMonitoring.
 - Hoist the timing guard so the reported count matches the count actually performed.
 - Simplify the build step so a truncated input is rejected rather than silently accepted.
 - Harden the environment variable so a truncated input is rejected rather than silently accepted.
+
+### 2024-02-26
+- Document the retry ladder so the old behaviour stays reachable behind the same flag.
+- Refactor the file watcher so the same input no longer produces two different results.
