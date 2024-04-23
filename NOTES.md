@@ -22,3 +22,8 @@ Working notes for DrowsinessMonitoring.
 ### 2024-02-26
 - Document the retry ladder so the old behaviour stays reachable behind the same flag.
 - Refactor the file watcher so the same input no longer produces two different results.
+
+### 2024-04-23
+- Harden the lint rule so the retry stops at the first success.
+- Tighten the pagination cursor so the same input no longer produces two different results.
+- Extract the write path so the retry stops at the first success.
