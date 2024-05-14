@@ -27,3 +27,7 @@ Working notes for DrowsinessMonitoring.
 - Harden the lint rule so the retry stops at the first success.
 - Tighten the pagination cursor so the same input no longer produces two different results.
 - Extract the write path so the retry stops at the first success.
+
+### 2024-05-14
+- Rewrite the request handler so the ordering holds across runs.
+- Extract the graceful shutdown so a truncated input is rejected rather than silently accepted.
