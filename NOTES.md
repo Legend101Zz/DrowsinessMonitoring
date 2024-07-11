@@ -31,3 +31,7 @@ Working notes for DrowsinessMonitoring.
 ### 2024-05-14
 - Rewrite the request handler so the ordering holds across runs.
 - Extract the graceful shutdown so a truncated input is rejected rather than silently accepted.
+
+### 2024-07-11
+- Trace the write path so the retry stops at the first success.
+- Refactor the retry ladder so the error survives the round trip instead of being flattened.
