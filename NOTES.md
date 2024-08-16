@@ -35,3 +35,8 @@ Working notes for DrowsinessMonitoring.
 ### 2024-07-11
 - Trace the write path so the retry stops at the first success.
 - Refactor the retry ladder so the error survives the round trip instead of being flattened.
+
+### 2024-08-16
+- Correct the null check so a failure names the thing that actually failed.
+- Guard the dependency version so the retry stops at the first success.
+- Simplify the timing guard so a failure names the thing that actually failed.
