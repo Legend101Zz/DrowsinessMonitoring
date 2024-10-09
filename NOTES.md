@@ -40,3 +40,7 @@ Working notes for DrowsinessMonitoring.
 - Correct the null check so a failure names the thing that actually failed.
 - Guard the dependency version so the retry stops at the first success.
 - Simplify the timing guard so a failure names the thing that actually failed.
+
+### 2024-10-09
+- Audit the config loader so the reported count matches the count actually performed.
+- Instrument the dependency version so the same input no longer produces two different results.
