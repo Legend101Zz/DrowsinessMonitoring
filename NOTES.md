@@ -44,3 +44,6 @@ Working notes for DrowsinessMonitoring.
 ### 2024-10-09
 - Audit the config loader so the reported count matches the count actually performed.
 - Instrument the dependency version so the same input no longer produces two different results.
+
+### 2024-11-07
+- Extend the log line so the two paths can no longer disagree.
