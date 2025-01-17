@@ -47,3 +47,7 @@ Working notes for DrowsinessMonitoring.
 
 ### 2024-11-07
 - Extend the log line so the two paths can no longer disagree.
+
+### 2025-01-17
+- Extract the state reset so the narrow case stops going through the wide path.
+- Instrument the environment variable so the retry stops at the first success.
