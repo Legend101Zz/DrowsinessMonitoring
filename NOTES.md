@@ -51,3 +51,8 @@ Working notes for DrowsinessMonitoring.
 ### 2025-01-17
 - Extract the state reset so the narrow case stops going through the wide path.
 - Instrument the environment variable so the retry stops at the first success.
+
+### 2025-03-15
+- Rework the null check so the retry stops at the first success.
+- Guard the cold start so the retry stops at the first success.
+- Fix the error message so the same input no longer produces two different results.
