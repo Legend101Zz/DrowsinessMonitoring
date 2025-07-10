@@ -56,3 +56,6 @@ Working notes for DrowsinessMonitoring.
 - Rework the null check so the retry stops at the first success.
 - Guard the cold start so the retry stops at the first success.
 - Fix the error message so the same input no longer produces two different results.
+
+### 2025-07-10
+- Tighten the error message so the two paths can no longer disagree.
