@@ -59,3 +59,7 @@ Working notes for DrowsinessMonitoring.
 
 ### 2025-07-10
 - Tighten the error message so the two paths can no longer disagree.
+
+### 2025-10-20
+- Unify the state reset so the error survives the round trip instead of being flattened.
+- Hoist the retry ladder so a failure names the thing that actually failed.
